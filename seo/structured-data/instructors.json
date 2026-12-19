@@ -60,7 +60,7 @@
       "@type": "Person",
       "@id": "https://prxsjiujitsu.com/instructors/#darien",
       "name": "Darien Molina",
-      "description": "Darien brings over 10 years of training and competitive experience to the adult program. His instruction emphasizes fundamentals, technical problem-solving, and applying techniques in practice.",
+      "description": "Darien brings training and competition experience to the adult program. His instruction emphasizes fundamentals, technical problem-solving, and applying techniques in practice.",
       "jobTitle": "Head Coach · Adult Program",
       "worksFor": {
         "@id": "https://prxsjiujitsu.com/#academy"
@@ -70,7 +70,7 @@
       "@type": "Person",
       "@id": "https://prxsjiujitsu.com/instructors/#nikki",
       "name": "Nikki Molina",
-      "description": "Nikki is a black belt with over 10 years of experience across kids, adult, and women's programs. She leads the kids and women's programs with an emphasis on clear instruction, controlled practice, and skill development.",
+      "description": "Nikki is a black belt with experience across kids, adult, and women's programs. She leads the kids and women's programs with an emphasis on clear instruction, controlled practice, and skill development.",
       "jobTitle": "Black Belt · Kids & Women's Programs",
       "worksFor": {
         "@id": "https://prxsjiujitsu.com/#academy"

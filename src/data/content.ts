@@ -55,9 +55,10 @@ export const schedule: { day: string; sessions: Session[] }[] = [
   ] },
   { day: 'Saturday', sessions: [{ time: '11:00 AM', name: 'All Levels No-Gi', detail: 'Beginners welcome', kind: 'nogi' }] },
 ];
+export const combinedExperience = { years: 20, label: 'years of combined experience' };
 export const coaches = [
-  { name: 'Darien Molina', image: 'darien', role: 'Head Coach · Adult Program', bio: 'Darien brings over 10 years of training and competitive experience to the adult program. His instruction emphasizes fundamentals, technical problem-solving, and applying techniques in practice.' },
-  { name: 'Nikki Molina', image: 'nikki', role: "Black Belt · Kids & Women's Programs", bio: "Nikki is a black belt with over 10 years of experience across kids, adult, and women's programs. She leads the kids and women's programs with an emphasis on clear instruction, controlled practice, and skill development." },
+  { name: 'Darien Molina', image: 'darien', role: 'Head Coach · Adult Program', bio: 'Darien brings training and competition experience to the adult program. His instruction emphasizes fundamentals, technical problem-solving, and applying techniques in practice.' },
+  { name: 'Nikki Molina', image: 'nikki', role: "Black Belt · Kids & Women's Programs", bio: "Nikki is a black belt with experience across kids, adult, and women's programs. She leads the kids and women's programs with an emphasis on clear instruction, controlled practice, and skill development." },
 ];
 export const classes = {
   intro: 'View the weekly schedule for kids, adult beginners, Gi, No-Gi, and open training. Classes run Monday through Saturday.',
