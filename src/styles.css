@@ -94,6 +94,15 @@ html.lenis{scroll-behavior:auto!important}
 body .maonrails-popup .close:before{color:var(--ink)!important}
 body .maonrails-popup :focus-visible{outline:3px solid #000!important;outline-offset:3px;box-shadow:0 0 0 3px var(--cream)!important}
 body .maonrails-popup .booking-next-step{font:400 16px/1.5 var(--body);color:var(--muted);margin:0 0 24px}
+/* Gymdesk injects its form without its own stylesheet: stack each label over a full-width field so nothing runs off a phone screen, and keep the thank-you note hidden until Gymdesk shows it after a successful send. */
+body .maonrails-popup{overflow-x:hidden!important}
+body .maonrails-popup .labelpair{margin:0 0 16px}
+body .maonrails-popup .labelpair:not(.sms-opt-in)>label,body .maonrails-popup form>label{display:block!important;margin:0 0 6px!important}
+body .maonrails-popup input.text,body .maonrails-popup textarea{display:block!important;width:100%!important;max-width:100%!important;box-sizing:border-box!important}
+body .maonrails-popup textarea{min-height:110px!important;resize:vertical}
+body .maonrails-popup .sms-privacy-notice{font-size:12px;line-height:1.5;color:var(--muted);margin:8px 0 0}
+body .maonrails-popup .buttons{margin-top:20px}
+body .maonrails-popup .form-sent{display:none}
 .session time{font-size:14px;font-weight:600}
 .session p{font-size:13px}
 .schedule-zone{font-size:12px}
